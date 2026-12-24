@@ -1,6 +1,5 @@
-# Quota Pulse implementation plan
-1. Red-Green: core normalization, allowlisted sources, sort/dedup, predictions and escaping.
-2. Red-Green: public fetch, timeout, size cap, concurrency, stale cache.
-3. Red-Green: loopback read-only page service, secure routes, appearance and categories.
-4. Package manifest, Magpie bootstrap, official sources, licensed data snapshot, documentation and CI.
-5. Run Node/Bun tests, Windows Magpie in sandbox HOME, publish own repo with topic and verify discovery/install. No production restart while PI runs. Review suspicious source URLs, future timestamps, duplicate dates, missing records, offline and port conflicts.
+# Quota Pulse 0.2.0 implementation plan
+1. Test strict temporary-event classification and independent automatic/banked forecast range.
+2. Expand 19-vendor catalog, only verified source links and exceptional dated events.
+3. Validate owner-maintained official event registry with trusted per-provider domains, fixed endpoint and cache. No crawling or executing external content.
+4. Test no ordinary refresh predictions, unavailable source states, isolated page service and remote GitHub install. Run Node/Bun and Windows/Mac/Linux CI; publish versioned release when verified.

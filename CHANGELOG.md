@@ -1,0 +1,10 @@
+# Changelog
+
+## 0.2.0
+- Focus on exceptional automatic and banked resets rather than normal usage windows.
+- Expand official source catalog to 19 services.
+- Separate forecasts based on distinct recent event dates and display a low-confidence historical interval.
+- Add two documented Alibaba Cloud events and a validated remote public event registry with bundled fallback.
+- Exclude ordinary limits and generic policy changes from prediction history.
+## 0.1.0
+- Initial Windows-first Magpie page, public Codex/Claude index, official link sources, cache and tests.

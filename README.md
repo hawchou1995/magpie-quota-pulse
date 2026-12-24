@@ -1,17 +1,28 @@
 # Quota Pulse · 额度脉搏
 
-Independent open-source Magpie page plugin, Windows-first. Public Codex/Claude quota-reset announcements, original-source links, historical gaps and **low-confidence** next-date estimates. Kimi, Grok and DeepSeek official policy references are included, not live history. It does not access accounts, credentials, messages, Magpie's gateway, or spend model credits.
+Magpie 独立开源插件，专注**官方临时自动重置和赠送 Reset**。普通的日、周、月周期刷新、收费重置和额度倍增政策不计入预测。不读取用户账户、聊天记录、API Key 或本地网关数据，不消耗模型额度。
 
-## Install
-Magpie → Plugins → Discover → search **magpie-quota-pulse**, or open plugin install and enter `github:hawchou1995/magpie-quota-pulse`. This is an independent, unreviewed community plugin. GitHub indexing can take time. The local service binds only to 127.0.0.1:19183; select another valid free port in the plugin's own settings if it conflicts. No separate console or runtime downloads beyond Magpie's own Bun host.
+## 安装
 
-## Data & attribution
-- Public Codex/Claude data via [Retro AI Tracker API](https://retroaitracker.com/api), [Codex](https://retroaitracker.com/codex-resets), [Claude](https://retroaitracker.com/claude-resets), CC BY 4.0. We filter, normalize, deduplicate and calculate our own estimates. Original posts belong to their respective authors; no text copied from X posts. Third-party indexed completion is not a personal account confirmation.
-- Rule summaries independently authored from linked official help pages, marked by verification date. No affiliation with any vendor. Direct X access may require credentials; no circumvention or scraping. No live history feed for Kimi/Grok/DeepSeek yet.
-- Refresh every 10 min while host runs (API cache 5 min); stale data retained in memory, bundle fallback on restart. Rate limits & network failures back off. Estimates use the latest six distinct completed days in the past 90 days, at least five and a recent completed record; observed gap range is displayed — not a guaranteed schedule. Banked, pending and policy events do not count.
-- Data never gets sent to a model. Public source GET requests contain no user-specific data. Only read-only public HTML is exposed on loopback.
+Magpie → 插件 → 发现 → 搜索 `magpie-quota-pulse`（GitHub 社区、非官方审核插件）。若索引尚未刷新，可在插件安装入口输入：
 
-## Development
-`node --test test/*.test.mjs` (Node 22+); `bun test`; `node serve.mjs` for local development. Use an isolated Magpie HOME to install; production plugin installation can restart the host, so do not interrupt active requests.
+```text
+github:hawchou1995/magpie-quota-pulse
+```
 
-MIT source code; third-party data CC BY 4.0. Not a fork or derivative of ResetBell.
+Windows 已在隔离 Magpie Web 实测；使用 Magpie 官方 Page Service，只监听 127.0.0.1:19183，无额外终端窗口。端口冲突时通过插件自身 port 配置选择空闲端口。
+
+## 数据与预测
+
+- Codex、Claude：基于 [Retro AI Tracker 公共 API](https://retroaitracker.com/api)，[Codex](https://retroaitracker.com/codex-resets)、[Claude](https://retroaitracker.com/claude-resets)，CC BY 4.0 授权。带原帖链接（如 Tibo），并明确说明属于第三方索引，不冒充已独立核验的原帖；10 分钟检查一次。
+- 官方事件表：独立核验的公开公告及有据可查的临时重置，30 分钟检查本仓库的 `data/official-events.json`；表由维护者/贡献者审查更新，不自动将网页变化、传言或正常周期标为重置。当前阿里云百炼已录入两项官方历史事件。
+- 19 家服务查证入口，包括 Gemini、Antigravity、Kimi、MiniMax、GLM、Qwen、Copilot、Ollama、OpenRouter、WorkBuddy 国际、TRAE 国际、火山方舟、StepFun、OpenCode Go、Cursor、Grok、DeepSeek、Codex、Claude。仅 Codex/Claude 有实时授权历史索引；其它厂商若暂无可验证样本，显示没有记录/暂不可预测。
+- 自动重置和赠送重置分别统计，先排除预告、普通配额周期和规则变化，再按 UTC 独立事件日期去重。最近 90 天最后六个日期，至少五个且最近事件在30天内，使用中位间隔及观察到的最短/最长间隔形成**低置信度参考区间**。不是官方周期、概率保证或个人到账说明。
+- 上游不可达使用最近的内存缓存或随包数据；时间戳、来源与状态明确显示。第三方数据 CC BY 4.0，已过滤、重排、去重并生成统计。原帖归各作者所有，无原帖正文复制。官方事件表为事实摘要与原文链接。
+- 网络请求固定 HTTPS 公开地址，不传账户/密钥；无自动兑换、购买、后台模型请求或账户读取权限。
+
+## 开发与贡献
+
+Node 22+ / Bun（无运行时依赖）。`npm test`、`bun test`、`npm pack --dry-run`。通过隔离 HOME 测试 Magpie；更改生产插件会重启插件宿主，请不要中断进行中的请求。新增厂商或临时事件需提供官方原文、适用范围、发布时间、状态；普通配额刷新不提交。参见 [验收记录](docs/validation.md)。
+
+MIT 源代码；第三方历史数据 CC BY 4.0。独立开发，与 ResetBell、Retro AI Tracker 及各平台无从属或官方合作关系。

@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "checkedAt": "2026-12-24T15:35:00Z",
+  "events": {
+    "qwen": [
+      {
+        "at": "2026-09-22T00:00:00Z",
+        "dayOnly": true,
+        "kind": "completed",
+        "evidence": "official",
+        "scope": "百炼 Token Plan 个人版：取消周限时，现有订阅月额度一次恢复，原订阅周期不变。",
+        "source": "https://www.alibabacloud.com/help/en/model-studio/token-plan-personal-overview"
+      },
+      {
+        "at": "2026-08-05T00:00:00Z",
+        "dayOnly": true,
+        "kind": "banked",
+        "evidence": "official",
+        "scope": "2026-08-05 起，符合条件的既有 Token Plan 个人版订阅获赠一次七日额度重置，须在有效期内使用。",
+        "source": "https://www.alibabacloud.com/en/notice/alibaba_cloud_model_studio_model_upgrade_notice_81a"
+      }
+    ]
+  }
+}

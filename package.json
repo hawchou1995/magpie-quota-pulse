@@ -1,7 +1,7 @@
 {
   "name": "magpie-quota-pulse",
-  "version": "0.1.0",
-  "description": "Public quota reset history and low-confidence estimates for Magpie; no account access.",
+  "version": "0.2.0",
+  "description": "Temporary public quota reset forecasts and verified sources for Magpie",
   "type": "module",
   "main": "./index.mjs",
   "files": [
@@ -14,7 +14,7 @@
     "serve.mjs"
   ],
   "scripts": {
-    "test": "node --test test/core.test.mjs test/feed.test.mjs test/server.test.mjs test/package.test.mjs",
+    "test": "node --test test/core.test.mjs test/feed.test.mjs test/server.test.mjs test/package.test.mjs test/catalog.test.mjs test/registry.test.mjs",
     "start": "node serve.mjs"
   },
   "keywords": [

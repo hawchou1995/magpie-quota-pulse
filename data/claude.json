@@ -26,13 +26,6 @@
       "scope": "Ultra, Team Premium, Pro + Team Standard"
     },
     {
-      "at": "2026-10-30T17:29:07Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/claudeai/status/2116220869479428500",
-      "scope": "Ultra (formerly Max 20x)"
-    },
-    {
       "at": "2026-09-22T16:44:06Z",
       "dayOnly": false,
       "label": "Banked reset",
@@ -52,27 +45,6 @@
       "label": "Completed",
       "source": "https://x.com/ClaudeDevs/status/2094856679250919746",
       "scope": "all"
-    },
-    {
-      "at": "2026-08-29T16:47:23Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/ClaudeDevs/status/2093742321473065266",
-      "scope": "paid plans"
-    },
-    {
-      "at": "2026-08-18T19:35:49Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/ClaudeDevs/status/2089798442306711646",
-      "scope": "paid plans"
-    },
-    {
-      "at": "2026-07-18T16:04:15Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/ClaudeDevs/status/2078511173759324328",
-      "scope": "paid plans"
     },
     {
       "at": "2026-07-16T03:58:48Z",
@@ -131,32 +103,11 @@
       "scope": "Pro + Max"
     },
     {
-      "at": "2026-05-28T16:59:09Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/ClaudeDevs/status/2060043211129909732",
-      "scope": "See original post"
-    },
-    {
       "at": "2026-05-15T18:00:14Z",
       "dayOnly": false,
       "label": "Completed",
       "source": "https://x.com/ClaudeDevs/status/2055347539923308703",
       "scope": "all"
-    },
-    {
-      "at": "2026-05-13T19:07:51Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/ClaudeDevs/status/2054639777685934564",
-      "scope": "paid plans"
-    },
-    {
-      "at": "2026-05-06T16:36:21Z",
-      "dayOnly": false,
-      "label": "Limit update",
-      "source": "https://x.com/ClaudeDevs/status/2052064938840228237",
-      "scope": "paid plans"
     },
     {
       "at": "2026-04-23T17:44:48Z",
