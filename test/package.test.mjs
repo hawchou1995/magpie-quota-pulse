@@ -1,0 +1,4 @@
+import {test} from 'node:test';import assert from 'node:assert/strict';import fs from 'node:fs';import {normalizeFeed} from '../lib/core.mjs';
+const root=new URL('../',import.meta.url);const read=p=>JSON.parse(fs.readFileSync(new URL(p,root)));
+test('manifest is page-only without private permissions and has valid service bootstrap',()=>{const p=read('package.json');assert.equal(p.name,'magpie-quota-pulse');assert.deepEqual(p.magpie.permissions,[]);assert.equal(p.magpie.page.service.port,p.magpie.options.port);for(const f of [p.main,p.magpie.page.file,p.magpie.page.icon])assert.ok(fs.existsSync(new URL(f,root)));assert.ok(!p.files.includes('.sandbox'));});
+test('bundled feed snapshots are attributed and useful offline',()=>{for(const p of ['codex','claude']){const f=read('data/'+p+'.json');assert.equal(f.license,'CC BY 4.0');assert.ok(normalizeFeed(f,p,Date.now()).entries.length>=5);}});

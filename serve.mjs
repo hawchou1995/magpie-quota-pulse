@@ -1,0 +1,1 @@
+import {startServer} from './lib/server.mjs';const port=Number(process.env.PORT||19183);const s=await startServer({port});console.log('Quota Pulse: http://127.0.0.1:'+s.address().port);

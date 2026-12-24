@@ -1,0 +1,57 @@
+{
+  "name": "magpie-quota-pulse",
+  "version": "0.1.0",
+  "description": "Public quota reset history and low-confidence estimates for Magpie; no account access.",
+  "type": "module",
+  "main": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "page",
+    "data",
+    "README.md",
+    "LICENSE",
+    "serve.mjs"
+  ],
+  "scripts": {
+    "test": "node --test test/core.test.mjs test/feed.test.mjs test/server.test.mjs test/package.test.mjs",
+    "start": "node serve.mjs"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "quota-reset",
+    "codex",
+    "claude"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hawchou1995/magpie-quota-pulse.git"
+  },
+  "magpie": {
+    "name": "Quota Pulse",
+    "summary": {
+      "en": "Public reset announcements and history, source links and cautious estimates; no account credentials.",
+      "zh": "公开额度重置历史、原帖与参考时间，不读取用户账户。"
+    },
+    "page": {
+      "title": "Quota Pulse",
+      "titles": {
+        "zh": "额度脉搏",
+        "zh-TW": "額度脈搏"
+      },
+      "file": "page/index.html",
+      "icon": "page/icon.svg",
+      "service": {
+        "port": 19183,
+        "option": "port"
+      }
+    },
+    "options": {
+      "port": 19183
+    },
+    "permissions": [],
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMyMzM5NTAiLz48cGF0aCBkPSJNOSAzN2gxMWw2LTE4IDExIDI3IDYtMTVoMTIiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzk1ZDdmZSIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz48L3N2Zz4="
+  }
+}

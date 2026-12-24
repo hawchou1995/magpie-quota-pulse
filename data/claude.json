@@ -1,0 +1,176 @@
+{
+  "provider": "claude",
+  "generatedAt": "2026-12-24T15:21:54.595Z",
+  "license": "CC BY 4.0",
+  "attribution": "Retro AI Tracker, https://retroaitracker.com/claude-resets",
+  "entries": [
+    {
+      "at": "2026-12-21T19:45:12Z",
+      "dayOnly": false,
+      "label": "Banked reset",
+      "source": "https://x.com/ClaudeDevs/status/2135099285721289000",
+      "scope": "Pro, Max, Ultra, Team + seat-based Enterprise"
+    },
+    {
+      "at": "2026-11-10T21:59:58Z",
+      "dayOnly": false,
+      "label": "Banked reset",
+      "source": "https://x.com/ClaudeDevs/status/2120275296637321476",
+      "scope": "Pro, Max, Ultra + Team"
+    },
+    {
+      "at": "2026-11-09T19:04:19Z",
+      "dayOnly": false,
+      "label": "Banked reset",
+      "source": "https://x.com/ClaudeDevs/status/2119868704544711108",
+      "scope": "Ultra, Team Premium, Pro + Team Standard"
+    },
+    {
+      "at": "2026-10-30T17:29:07Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/claudeai/status/2116220869479428500",
+      "scope": "Ultra (formerly Max 20x)"
+    },
+    {
+      "at": "2026-09-22T16:44:06Z",
+      "dayOnly": false,
+      "label": "Banked reset",
+      "source": "https://x.com/ClaudeDevs/status/2102438800836489554",
+      "scope": "Pro, Max + Team"
+    },
+    {
+      "at": "2026-09-04T20:08:45Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/lydiahallie/status/2095967323412930677",
+      "scope": "Max"
+    },
+    {
+      "at": "2026-09-01T18:35:27Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2094856679250919746",
+      "scope": "all"
+    },
+    {
+      "at": "2026-08-29T16:47:23Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/ClaudeDevs/status/2093742321473065266",
+      "scope": "paid plans"
+    },
+    {
+      "at": "2026-08-18T19:35:49Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/ClaudeDevs/status/2089798442306711646",
+      "scope": "paid plans"
+    },
+    {
+      "at": "2026-07-18T16:04:15Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/ClaudeDevs/status/2078511173759324328",
+      "scope": "paid plans"
+    },
+    {
+      "at": "2026-07-16T03:58:48Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2077603834453770467",
+      "scope": "all"
+    },
+    {
+      "at": "2026-07-09T18:01:18Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2075279141352706215",
+      "scope": "all"
+    },
+    {
+      "at": "2026-07-01T21:16:35Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2072429181565288665",
+      "scope": "all"
+    },
+    {
+      "at": "2026-06-20T00:05:06Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2068122937308426676",
+      "scope": "all"
+    },
+    {
+      "at": "2026-06-19T02:50:28Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2067802163498352929",
+      "scope": "affected users"
+    },
+    {
+      "at": "2026-06-13T02:24:00Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2065621176735646006",
+      "scope": "all"
+    },
+    {
+      "at": "2026-06-09T21:48:01Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2064464557951852643",
+      "scope": "all"
+    },
+    {
+      "at": "2026-06-01T17:35:01Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2061501787769893055",
+      "scope": "Pro + Max"
+    },
+    {
+      "at": "2026-05-28T16:59:09Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/ClaudeDevs/status/2060043211129909732",
+      "scope": "See original post"
+    },
+    {
+      "at": "2026-05-15T18:00:14Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2055347539923308703",
+      "scope": "all"
+    },
+    {
+      "at": "2026-05-13T19:07:51Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/ClaudeDevs/status/2054639777685934564",
+      "scope": "paid plans"
+    },
+    {
+      "at": "2026-05-06T16:36:21Z",
+      "dayOnly": false,
+      "label": "Limit update",
+      "source": "https://x.com/ClaudeDevs/status/2052064938840228237",
+      "scope": "paid plans"
+    },
+    {
+      "at": "2026-04-23T17:44:48Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2047371123185287223",
+      "scope": "all"
+    },
+    {
+      "at": "2026-04-16T20:02:04Z",
+      "dayOnly": false,
+      "label": "Completed",
+      "source": "https://x.com/ClaudeDevs/status/2044868953206612154",
+      "scope": "all"
+    }
+  ]
+}
