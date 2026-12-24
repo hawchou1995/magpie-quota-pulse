@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.2.1
+- Use empirical interquartile reference range with complete observed gap range; no stale date presented as upcoming.
+
 ## 0.2.0
 - Focus on exceptional automatic and banked resets rather than normal usage windows.
 - Expand official source catalog to 19 services.
