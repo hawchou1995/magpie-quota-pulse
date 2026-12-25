@@ -3,3 +3,11 @@ test('overview shows all tracked providers and keeps references out of the plugi
 test('external source control requests documented host open, never changes location',()=>{let onClick,opened;const button={dataset:{source:'https://x.com/thsottiaux/status/123'}};const parent={postMessage:(m,target)=>{opened={m,target}}};const window={parent};runInNewContext(externalScript,{window,URL,document:{addEventListener:(type,fn)=>{onClick=fn}}});onClick({target:{closest:()=>button},preventDefault(){}});assert.deepEqual(JSON.parse(JSON.stringify(opened.m)),{magpie:1,method:'url.open',params:{url:'https://x.com/thsottiaux/status/123'}});assert.equal(opened.target,'*')});
 test('invalid source does not request open',()=>{let click,opened=false;const window={parent:{postMessage:()=>{opened=true}}};runInNewContext(externalScript,{window,URL,document:{addEventListener:(_,fn)=>click=fn}});click({target:{closest:()=>({dataset:{source:'javascript:alert(1)'}})},preventDefault(){}});assert.equal(opened,false)});
 test('live refresh waits while a popover is active, then refreshes; offline never schedules',()=>{let queue=[],open=true,reloads=0;const run=live=>runInNewContext(externalScript,{document:{body:{dataset:{live}},addEventListener(){},querySelector:()=>open?{}:null},setTimeout:(f,ms)=>queue.push({f,ms}),location:{reload:()=>reloads++},window:{},URL});run('false');assert.equal(queue.length,0);run('true');assert.equal(queue[0].ms,600000);queue.shift().f();assert.equal(reloads,0);assert.equal(queue[0].ms,30000);open=false;queue.shift().f();assert.equal(reloads,1)});
+test('next reset shows only remaining Beijing dates; original reference remains in backtest popover',()=>{
+ const now=Date.parse('2026-12-25T00:00Z');
+ const entries=[5,7,9,11,18,25,32,39,46,53].map((d,i)=>({at:new Date(now-d*86400000).toISOString(),kind:'completed',evidence:'indexed-completion',source:'https://x.com/thsottiaux/status/'+(100+i)}));
+ const h=renderOverview({now,states:{codex:{status:'live',feed:{entries,generatedAt:new Date(now).toISOString()}}}});
+ assert.match(h,/windowdate">2026-12-25<\/span> — <wbr><span class="windowdate">2026-12-27<\/span>/);
+ assert.match(h,/原始参考区间 2026-12-22 — 2026-12-27/);assert.match(h,/参考窗口已开始/);
+ assert.doesNotMatch(h,/windowdate">2026-12-22/);
+});
