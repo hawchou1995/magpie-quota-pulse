@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.0 (2026-12-25)
+- Keep a real bundled offline summary in the native desktop entry, allow explicit live navigation after warmup; use the supported Web service proxy.
+- Focus the catalogue on the five Mac reference providers plus Qwen; distinguish unverified leads from completed resets.
+- Compact original industrial layout with high-density history and evidence panel.
+
 ## 0.2.2 - 2026-12-25
 
 - Fix the local service URL in native Windows Magpie (Wails localhost origin); retain loopback-only service, existing remote bridge routing and regression coverage.
