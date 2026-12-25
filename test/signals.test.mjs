@@ -1,0 +1,4 @@
+import test from 'node:test';import assert from 'node:assert/strict';import {validateSignals} from '../lib/signals.mjs';
+const now=Date.parse('2026-12-25T00:00Z');
+const e={at:'2026-12-24T02:35:00Z',state:'announced',action:'banked',source:'https://x.com/Ronny_MiniMax/status/2135927331709759927',corroboration:'https://resetnow.ai/en/events/2026-12-24-minimax-holiday-reset-card/',summary:'reported card',scope:'订阅用户'};
+test('reported signals validate provider/handle, state, evidence URLs and date without becoming completed',()=>{const o=validateSignals({minimax:[e,{...e,state:'completed'},{...e,source:'https://x.com/evil/status/123'},{...e,corroboration:'https://evil.example/x'},{...e,at:'2027-01-01T00:00Z'},e],kimi:[e]},now);assert.equal(o.minimax.length,1);assert.equal(o.minimax[0].evidence,'reported');assert.equal(o.minimax[0].kind,undefined);assert.equal(o.kimi.length,0);});
