@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.2 (2026-12-25)
+- Show only the remaining forecast dates starting today in Beijing time; keep original statistical windows in backtest details.
+- Mark yesterday-ended windows as expired at Beijing midnight without inventing a replacement prediction.
+
 ## 0.5.1 (2026-12-25)
 - Keep the actual last VenHub check timestamp separate from Retry-After scheduling; preserve cached records during rate limits.
 - Mark Kimi and Qwen as offline when their first automatic index request fails, without hiding official evidence.
