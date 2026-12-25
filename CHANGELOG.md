@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.1 (2026-12-25)
+- Keep the actual last VenHub check timestamp separate from Retry-After scheduling; preserve cached records during rate limits.
+- Mark Kimi and Qwen as offline when their first automatic index request fails, without hiding official evidence.
+
 ## 0.5.0 (2026-12-25)
 - Native desktop automatically enters the live overview after host warmup; controlled periodic refresh defers while details are open.
 - Add VenHub automatic Kimi/Qwen index with attribution, shared conditional cache and official-record deduplication.
