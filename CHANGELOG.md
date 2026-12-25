@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.0 (2026-12-25)
+- Native desktop automatically enters the live overview after host warmup; controlled periodic refresh defers while details are open.
+- Add VenHub automatic Kimi/Qwen index with attribution, shared conditional cache and official-record deduplication.
+- Fixed table columns, non-displacing details popovers, and clickable references without raw URL expansion.
+
 ## 0.4.0 (2026-12-25)
 - Separate public reset signals and indexed completion, include Kimi, MiniMax and Antigravity scope.
 - Implement minimum ten comparable observations, historical interval and walk-forward backtest; stale or sparse sources do not predict.

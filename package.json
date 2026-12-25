@@ -1,6 +1,6 @@
 {
   "name": "magpie-quota-pulse",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "description": "Temporary public quota reset forecasts and verified sources for Magpie",
   "type": "module",
   "main": "./index.mjs",
@@ -14,7 +14,7 @@
     "serve.mjs"
   ],
   "scripts": {
-    "test": "node --test test/core.test.mjs test/feed.test.mjs test/server.test.mjs test/package.test.mjs test/catalog.test.mjs test/registry.test.mjs test/boot.test.mjs test/overview.test.mjs test/prediction.test.mjs test/signals.test.mjs test/aihot.test.mjs",
+    "test": "node --test test/core.test.mjs test/feed.test.mjs test/server.test.mjs test/package.test.mjs test/catalog.test.mjs test/registry.test.mjs test/boot.test.mjs test/overview.test.mjs test/prediction.test.mjs test/signals.test.mjs test/aihot.test.mjs test/venhub.test.mjs test/layout.test.mjs",
     "start": "node serve.mjs"
   },
   "keywords": [

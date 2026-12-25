@@ -5,3 +5,7 @@ document.addEventListener('click',event=>{
  if(window.parent!==window)window.parent.postMessage({magpie:1,method:'url.open',params:{url:url.href}},'*');
  else window.open(url.href,'_blank','noopener,noreferrer');
 });
+if(document.body?.dataset?.live==='true'){
+ const refresh=()=>{if(document.querySelector(':popover-open')){setTimeout(refresh,30000);return}location.reload()};
+ setTimeout(refresh,600000);
+}

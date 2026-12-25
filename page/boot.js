@@ -10,11 +10,11 @@
   document.body?.classList.toggle('dark',!!t?.dark);document.body?.classList.toggle('light',!t?.dark);
   u.searchParams.set('theme',t?.dark?'dark':'light');u.searchParams.set('filter','all');
   if(service){location.replace(u.href);return}
-  // Native sandbox does not permit a network readiness probe. The same full
-  // overview stays visible; sync is explicit and never required to view data.
+  // Native sandbox does not permit a network readiness probe. Show cached
+  // overview during host warmup, then use documented service navigation.
   open.addEventListener('click',()=>location.replace(u.href));
-  message.textContent='随包快照 · 本地服务启动中';
+  message.textContent='随包快照 · 正在自动连接实时数据';
   await new Promise(resolve=>setTimeout(resolve,6000));
-  open.disabled=false;message.textContent='随包快照 · 查看全量重置总览，点击同步更新';
+  open.disabled=false;location.replace(u.href);
  }catch{message.textContent='随包快照 · 实时服务不可用，可重试。'}
 })();
