@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2 - 2026-12-25
+
+- Fix the local service URL in native Windows Magpie (Wails localhost origin); retain loopback-only service, existing remote bridge routing and regression coverage.
+
 ## 0.2.1
 - Use empirical interquartile reference range with complete observed gap range; no stale date presented as upcoming.
 
