@@ -1,10 +1,9 @@
 import {readFileSync,writeFileSync} from 'node:fs';
-import {normalizeFeed,escapeHTML as h} from '../lib/core.mjs';
-import {officialEvents} from '../lib/official.mjs';
+import {normalizeFeed} from '../lib/core.mjs';
+import {officialEvents,verifiedAt} from '../lib/official.mjs';
+import {renderOverview,externalScript} from '../lib/view.mjs';
 const base=new URL('../',import.meta.url);
-const rows=['codex','claude','qwen'].map(p=>{
- const entries=p==='qwen'?officialEvents.qwen:normalizeFeed(JSON.parse(readFileSync(new URL('data/'+p+'.json',base),'utf8')),p).entries;
- const last=entries.find(e=>e.kind==='completed');return '<tr><td>'+h({codex:'OpenAI / Codex',claude:'Claude',qwen:'百炼 / Qwen'}[p])+'</td><td>'+(last?h(last.at.slice(0,10)):'未收录')+'</td><td>'+(last?'<a target="_blank" rel="noreferrer" href="'+h(last.source)+'">查看来源</a>':'—')+'</td></tr>';
-}).join('');
-const html='<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Quota Pulse</title><style>*{box-sizing:border-box}body{margin:16px;color:var(--magpie-fg,CanvasText);background:var(--magpie-bg,Canvas);font:13px system-ui}header{border-top:4px solid #e8c83e;border-bottom:1px solid #8888;padding:12px 0}h1{font-size:20px;margin:0}p{margin:8px 0}table{border-collapse:collapse;width:100%;max-width:900px;margin-top:12px}td,th{padding:8px;text-align:left;border-bottom:1px solid #8885}th{font-size:12px}button{border:1px solid #8888;background:Canvas;color:CanvasText;padding:6px 12px;font:inherit}a{color:LinkText}small{opacity:.8}</style></head><body><header><h1>额度脉搏 / QUOTA PULSE</h1><p id="message" role="status">正在连接实时服务 · 离线快照可用</p><button id="open-live" disabled>打开实时仪表盘</button> <button id="retry">重试</button></header><h2>随包快照 · 最近自动重置</h2><table><thead><tr><th>供应商</th><th>记录日期 UTC</th><th>证据</th></tr></thead><tbody>'+rows+'</tbody></table><p><small>离线数据不代表今日状态，不据此确认个人额度；桌面端预热后可手动连接；Web 端使用 Magpie 自身代理。Codex/Claude：Retro AI Tracker（CC BY 4.0）；Qwen：官方文档。</small></p><script src="_magpie/bridge.js"></script><script src="boot.js"></script></body></html>';
-writeFileSync(new URL('page/index.html',base),html);
+const states=Object.fromEntries(['codex','claude'].map(provider=>[provider,{status:'bundled',feed:normalizeFeed(JSON.parse(readFileSync(new URL('data/'+provider+'.json',base),'utf8')),provider)}]));
+const registry=Object.fromEntries(Object.entries(officialEvents).map(([p,entries])=>[p,{entries,status:'bundled',checkedAt:verifiedAt}]));
+writeFileSync(new URL('page/index.html',base),renderOverview({offline:true,states,registry}));
+writeFileSync(new URL('page/sources.js',base),externalScript);

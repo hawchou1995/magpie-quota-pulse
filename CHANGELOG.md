@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 (2026-12-25)
+- Show all tracked providers in one overview, both offline and live, followed by the combined event stream.
+- Open references using the documented Magpie bridge, without navigating the plugin frame. Keep selectable source addresses in history.
+- Refine desktop and narrow layouts, clear data provenance and forecast state.
+
 ## 0.3.0 (2026-12-25)
 - Keep a real bundled offline summary in the native desktop entry, allow explicit live navigation after warmup; use the supported Web service proxy.
 - Focus the catalogue on the five Mac reference providers plus Qwen; distinguish unverified leads from completed resets.
