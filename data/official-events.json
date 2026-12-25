@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "checkedAt": "2026-12-24T15:35:00Z",
+  "checkedAt": "2026-12-25T00:45:00Z",
   "events": {
     "qwen": [
       {
@@ -18,6 +18,71 @@
         "evidence": "official",
         "scope": "2026-08-05 起，符合条件的既有 Token Plan 个人版订阅获赠一次七日额度重置，须在有效期内使用。",
         "source": "https://www.alibabacloud.com/en/notice/alibaba_cloud_model_studio_model_upgrade_notice_81a"
+      }
+    ]
+  },
+  "signals": {
+    "codex": [
+      {
+        "at": "2026-12-24T00:24:00Z",
+        "state": "hint",
+        "action": "unknown",
+        "source": "https://x.com/thsottiaux/status/2135894450614550969",
+        "corroboration": "https://resetnow.ai/en/events/2026-12-24-codex-holiday-reset-teaser/",
+        "summary": "Tibo 提到为重置按钮制作声音；仅是可能信号，未宣布重置类型或时间。",
+        "scope": "Codex / ChatGPT，适用范围未知"
+      }
+    ],
+    "kimi": [
+      {
+        "at": "2026-12-23T00:00:00Z",
+        "dayOnly": true,
+        "state": "announced",
+        "action": "automatic",
+        "source": "https://m.ithome.com/html/1046596.htm",
+        "corroboration": "https://www.ithome.com/1/046/204.htm",
+        "summary": "媒体转述月之暗面公告：一次性退回月额度的四分之一，已用不足四分之一时退至零；非日常周期刷新。",
+        "scope": "Kimi 新老订阅用户；个人到账未核实"
+      }
+    ],
+    "minimax": [
+      {
+        "at": "2026-12-04T08:37:00Z",
+        "state": "announced",
+        "action": "banked",
+        "source": "https://x.com/Ronny_MiniMax/status/2128770752975671371",
+        "corroboration": "https://resetnow.ai/en/products/minimax/",
+        "summary": "M4 发布后团队人员公布两次重置卡发放；已过期批次不作为当前可领取权益。",
+        "scope": "MiniMax 订阅用户；原帖及到账未独立核验"
+      },
+      {
+        "at": "2026-12-23T16:46:00Z",
+        "state": "announced",
+        "action": "automatic",
+        "source": "https://x.com/Ronny_MiniMax/status/2135779185893462176",
+        "corroboration": "https://resetnow.ai/events/2026-12-24-minimax-holiday-usage-reset/",
+        "summary": "团队人员公布节日额外直接重置；实际完成和适用细节待核实。",
+        "scope": "MiniMax 订阅用户，具体套餐及地区未知"
+      },
+      {
+        "at": "2026-12-24T02:35:00Z",
+        "state": "announced",
+        "action": "banked",
+        "source": "https://x.com/Ronny_MiniMax/status/2135927331709759927",
+        "corroboration": "https://resetnow.ai/en/events/2026-12-24-minimax-holiday-reset-card/",
+        "summary": "第二份节日福利为一张可保留的重置卡；官方有效期未确认。",
+        "scope": "MiniMax 订阅用户，个人到账待核实"
+      }
+    ],
+    "antigravity": [
+      {
+        "at": "2026-12-24T22:51:00Z",
+        "state": "rolling",
+        "action": "automatic",
+        "source": "https://x.com/_mohansolo/status/2136233307503525904",
+        "corroboration": "https://geminiresets.net/resets/2026-12-24-holiday-reset-restores-gemini-quota-on-antigravity",
+        "summary": "公开报道团队正在执行 Gemini 节日额外恢复，原每周刷新时间不变。",
+        "scope": "仅 Antigravity 中 Gemini 配额，不代表 Gemini 网页或 AI Studio"
       }
     ]
   }

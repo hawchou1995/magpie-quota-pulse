@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.0 (2026-12-25)
+- Separate public reset signals and indexed completion, include Kimi, MiniMax and Antigravity scope.
+- Implement minimum ten comparable observations, historical interval and walk-forward backtest; stale or sparse sources do not predict.
+- Optional local AIHOT personal-use direct feed with fixed endpoints, conditional refresh and bounded retries.
+
 ## 0.3.1 (2026-12-25)
 - Show all tracked providers in one overview, both offline and live, followed by the combined event stream.
 - Open references using the documented Magpie bridge, without navigating the plugin frame. Keep selectable source addresses in history.
